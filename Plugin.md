@@ -19,3 +19,4 @@ Nugetから`Ched.Plugins`を参照に追加します。
 
   * [コンボ計算プラグイン](https://github.com/paralleltree/Ched/blob/develop/Ched/Plugins/ComboCalculator.cs)
   * [Seaurchin仕様コンボ計算プラグイン](https://github.com/paralleltree/Seaurchin/blob/develop/Cheddeaurchin/SeaurchinComboCounter.cs)
+  * [Susファイルインポートプラグイン](https://github.com/paralleltree/sus2img/blob/master/SusImportPlugin/SusImportPlugin.cs)
