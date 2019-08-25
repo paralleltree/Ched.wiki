@@ -11,3 +11,5 @@ Chedは、某スライドしてヘドバンする音ゲーの譜面エディタ�
   * [[組み込みプラグイン|BuiltInPlugins]]
   * [[プラグイン|Plugin]]
   * [[FAQ|FAQ]]
+
+Also available in: [[English|Home-EN]]
