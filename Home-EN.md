@@ -14,3 +14,13 @@ English translation provided by [@veroxzik](https://twitter.com/veroxzik).
   * [[Built-in Plugins|BuiltInPlugins-EN]]
   * [[Plugins|Plugin-EN]]
   * [[FAQ|FAQ-EN]]
+
+## Language Packs
+You can build a satellite assembly by creating language resource file to apply custom locale in the application.  
+Language resources are defined in `Ched\Localization\*.<locale name>.resx`.
+
+Building projects including language resources, you can obtain the satellite assembly named `<locale name>\Ched.resources.dll` in the output directory.
+
+### Available Language Packs
+
+  * [Chinese](https://github.com/kami-poi/Ched/releases/tag/v3.1.0.0t)
